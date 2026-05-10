@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Nimra Shahid Khan
 
-<!--
-**nimraskhan/nimraskhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Software Engineering Student at NUML University Islamabad
 
-Here are some ideas to get you started:
+💻 Passionate about:
+- Software Development
+- Java Programming
+- Cybersecurity
+- Web Development
+- Secure Coding
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- Java
+- C++
+- HTML/CSS/JavaScript
+- PHP & MySQL
+- Git & GitHub
+- Linux Basics
+
+## 🚀 Current Learning
+- Cybersecurity Fundamentals
+- Network Security
+- Ethical Hacking Basics
+
+
+## 📂 Featured Projects
+- Password Strength Analyzer
+- Portfolio Website
+- Java Mini Projects
+- Web Development Projects
+
+## 📫 Connect With Me
+- Email: nimraskhan01@gmail.com
