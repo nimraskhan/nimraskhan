@@ -4,6 +4,8 @@
 
 💻 Passionate about:
 - Software Development
+- AI/ML Engineering
+- Pyhton
 - Java Programming
 - Cybersecurity
 - Web Development
@@ -18,8 +20,10 @@
 - Linux Basics
 
 ## 🚀 Current Learning
+- Harvard CS50x Course
+- Python
+- AI/ML Fundamentals
 - Cybersecurity Fundamentals
-- Network Security
 - Ethical Hacking Basics
 
 
